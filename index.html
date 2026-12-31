@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Typing test</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&family=Space+Grotesk:wght@600;700&family=JetBrains+Mono&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>Typing test</h1>
+  <p class="lead">The timer starts when you type the first letter.</p>
+  <div class="row">
+    <label for="secs">Length</label>
+    <select id="secs" style="width:auto"><option value="15">15 seconds</option><option value="30" selected>30 seconds</option><option value="60">60 seconds</option></select>
+    <button type="button" id="again">New text</button>
+  </div>
+  <p id="prompt" aria-label="Text to type"></p>
+  <label for="typed">Type here</label>
+  <textarea id="typed" rows="3" autocomplete="off" autocapitalize="off" spellcheck="false"></textarea>
+  <p class="big" id="time" aria-live="off">30</p>
+  <p id="result" class="status" role="status"></p>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
